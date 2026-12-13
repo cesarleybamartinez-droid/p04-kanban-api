@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Base de datos SQLite local
+data/*.db
+data/kanban.db
+
+# Variables de entorno
+.env

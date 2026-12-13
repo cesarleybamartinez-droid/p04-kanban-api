@@ -1,0 +1,1 @@
+"""Capa de exposicion HTTP (FastAPI)."""
